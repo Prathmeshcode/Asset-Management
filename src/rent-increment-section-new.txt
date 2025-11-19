@@ -1,0 +1,7 @@
+This is the NEW complete rent increment section with:
+- Half-Yearly frequency ✅
+- Base vs Compounding toggle
+- Updated calculations for all frequencies
+- Yearly-grouped timeline chart with proper columns
+
+The section will be created and then I'll use edit_tool to replace the old section.

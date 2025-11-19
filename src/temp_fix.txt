@@ -1,0 +1,5 @@
+                        <span>
+                          {sharedLanguage === "marathi"
+                            ? `तुम्ही आणखी ${maxRooms - rooms.length} खोल्या जोडू शकता`
+                            : `You can add ${maxRooms - rooms.length} more room${maxRooms - rooms.length > 1 ? "s" : ""}`}
+                        </span>
